@@ -4,16 +4,7 @@
 # Whoami
 - 💻 A <b>web development</b> student from <b>Spain</b>. 
 - 🔥 Constantly working on new projects that I will be uploading around here.
-- ⚛️ Currently learing React
-
-
-## Things I like
-- ✈️ Traveling
-- 🏕️ Hiking
-- 📚 Reading
-- 🎮 Gaming
-
-
+  
 # Stats:
 <div align="center">
   <a href="https://github.com/anuraghazra/github-readme-stats">
